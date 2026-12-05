@@ -1,0 +1,14 @@
+:root {
+  --primary: #222;
+  --content: #333;
+}
+.dark {
+  --primary: #eee;
+  --content: #ddd;
+}
+body {
+  line-height: 1.75;
+}
+.post-title {
+  font-weight: normal;
+}

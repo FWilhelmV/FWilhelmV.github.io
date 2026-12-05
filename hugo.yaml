@@ -1,0 +1,29 @@
+baseURL: "https://FWWilhelm.github.io/"
+title: FWWilhelm
+languageCode: zh-cn
+theme: PaperMod
+enablelnlineShortcodes: true
+
+params:
+ description: "随笔记录"
+ defaultTheme: auto
+ ShowBreadCrumbs: false
+ ShowReadingTime: false
+ ShowWordCount: false
+ ShowToc: false
+ ShowPostNavLinks: false
+ socialIcons: []
+ homeInfoParams:
+   Title: "你好"
+   Content: "在这里写一些文字。"
+ 
+menu:
+  main:
+    - name: 文章
+      url: /posts/
+      weight: 1
+    - name: 关于
+      url: /about/
+      weight: 2
+
+
