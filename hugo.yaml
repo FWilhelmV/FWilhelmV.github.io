@@ -22,15 +22,15 @@ menu:
   main:
     - identifier: home
       name: 首页
-      pageRef: /
+      url: /
       weight: 1
     - identifier: posts
       name: 文章
-      pageRef: /posts/
+      url: /posts/
       weight: 2
     - identifier: about
       name: 关于
-      pageRef: /about/
+      url: /about/
       weight: 3
 
 
