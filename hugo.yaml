@@ -17,14 +17,20 @@ params:
    Title: "你好"
    Content: "在这里写一些文字。"
 
- 
-menu:
+ menu:
   main:
-    - name: 文章
-      url: /posts/
+    - identifier: home
+      name: 首页
+      pageRef: /
       weight: 1
-    - name: 关于
-      url: /about/
+    - identifier: posts
+      name: 文章
+      pageRef: /posts/
       weight: 2
+    - identifier: about
+      name: 关于
+      pageRef: /about/
+      weight: 3
+
 
 
