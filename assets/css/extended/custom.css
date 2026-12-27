@@ -32,7 +32,7 @@ body:has(.home-info)::before {
 /* 深色模式：dark 就在 body 上 */
 body.dark:has(.home-info)::before {
   color: #eee;
-  opacity: 0.10;
+  opacity: 0.35;
 }
 
 /* 让正文显示在背景上方 */
