@@ -1,6 +1,7 @@
 baseURL: "https://fwilhelmv.github.io/"
 title: FWWilhelm
-languageCode: zh-cn
+defaultContentLanguage: zh
+locale: zh-Hans-CN
 theme: PaperMod
 enablelnlineShortcodes: true
 
